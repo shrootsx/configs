@@ -1,0 +1,50 @@
+// Place your key bindings in this file to override the defaults
+[
+    {
+        "key": "alt+k",
+        "command": "cursorDown",
+        "when": "editorTextFocus"
+    },
+    {
+    "key": "alt+i",
+    "command": "cursorUp",
+    "when": "editorTextFocus"
+    },
+    {
+        "key": "alt+j",
+        "command": "cursorLeft",
+        "when": "editorTextFocus"
+    },
+    {
+    "key": "alt+l",
+    "command": "cursorRight",
+    "when": "editorTextFocus"
+    },
+    {
+    "key": "ctrl+alt+j",
+    "command": "cursorWordLeft",
+    "when": "editorTextFocus"
+    },
+    {
+    "key": "ctrl+alt+l",
+    "command": "cursorWordRight",
+    "when": "editorTextFocus"
+    },
+    {
+        "key": "ctrl+alt+i",
+        "command": "extension.multiCommand.execute",
+        "args": {
+          "command": "multiCommand.paragraphUp"
+        },
+        "when": "editorTextFocus"
+    },
+    {
+        "key": "ctrl+alt+k",
+        "command": "extension.multiCommand.execute",
+        "args": {
+          "command": "multiCommand.paragraphDown"
+        },
+        "when": "editorTextFocus"
+    }   
+  
+]

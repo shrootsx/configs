@@ -1,0 +1,45 @@
+{
+    "diffEditor.ignoreTrimWhitespace": false,
+    "security.restrictUNCAccess": false,
+    "git.confirmSync": false,
+    "security.workspace.trust.untrustedFiles": "open",
+    "git.openRepositoryInParentFolders": "always",
+    "python.defaultInterpreterPath": "C:\\Python39\\python.exe",
+    "editor.selectionHighlight": false,
+    "editor.smartSelect.selectSubwords": false,
+    "notebook.stickyScroll.enabled": true,
+    "editor.stickyTabStops": true,
+    "editor.stickyScroll.defaultModel": "indentationModel",
+    "git.suggestSmartCommit": false,
+    "outline.collapseItems": "alwaysCollapse",
+    "search.collapseResults": "auto",
+    "[python]": {
+        "diffEditor.ignoreTrimWhitespace": false
+    },
+    "multiCommand.commands": [
+    {
+        "command": "multiCommand.paragraphUp",
+        "sequence": [
+        {
+            "command": "cursorMove",
+            "args": {
+            "to": "prevBlankLine",
+            "by": "wrappedLine"
+            }
+        }
+        ]
+    },
+    {
+        "command": "multiCommand.paragraphDown",
+        "sequence": [
+        {
+            "command": "cursorMove",
+            "args": {
+            "to": "nextBlankLine",
+            "by": "wrappedLine"
+            }
+        }
+        ]
+    }
+    ]
+}
